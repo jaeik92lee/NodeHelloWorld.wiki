@@ -3,9 +3,9 @@
 - ejs view engine을 html로 변경할 예정
 
 ```
-1. npm install -gd express-generator
-2. npm install --save ejs
-3. express --view=ejs 'project name'
+$ npm install -gd express-generator
+$ npm install --save ejs
+$ express --view=ejs 'project name'
 ```
 
 ```js
@@ -14,3 +14,12 @@
 app.engine('html', require('ejs').renderFile);
 app.set('view engine', 'html');
 ```
+
+```
+$ npm start
+// localhost:3000 에서 확인
+```
+
+## Error 처리
+--> Cannot find module '...'
+--> npm install --save '...'
